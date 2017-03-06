@@ -7,8 +7,7 @@ Yet another bot for Slack that asks Jeopardy-like trivia questions. Uses the Sla
 See README.md for detailed instructions on how to install the bot on Heroku.
 
 ## User Manual
-- First time Setup
-- Global Moderator Guide
-- Moderator Guide
+- [[Global Moderator Guide]]
+- [[Moderator Guide]]
 - Player Guide
 - FAQ
