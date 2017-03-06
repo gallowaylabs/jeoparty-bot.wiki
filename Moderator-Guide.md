@@ -2,12 +2,17 @@ Have you been made a moderator in a Jeopardy Bot! enabled channel? If not, this 
 
 Moderators may adjust a number of aspects of the game state in a particular channel. Such changes include canceling a game in progress, skipping a clue, and adjusting player scores. We'll break down how to carry out such actions in the following sections. For the sake of conciseness, this guide will assume that the bot's username is "trebek", so for any example that starts with "trebek" you should replace that name with the username of your bot. 
 
-
 ## Cancel Game Currently In Progress
 To cancel a game currently in progress, say `trebek cancel game`. All points that players earned in the game (if any) are retained. A new game may immediately be started with `new game`. 
 
 ## Skipping a Clue
 To skip a clue, say `skip clue` or simply `skip`. This has no effect if there is no active clue. 
+
+## Adding More Moderators
+To add a moderator to the current channel, say `add moderator @username` where `@username` is the player's username (tab completion after an @ works best). 
+
+## Removing a Moderator
+To remove a moderator from the current channel, say `remove moderator @username` where `@username` is the player's username (tab completion after an @ works best). This command has no effect if the user is a global moderator. 
 
 ## Adjusting Player Scores
 Adjusting player scores can be accomplished in two ways: by adding a reaction to the correct answer or by the `judges adjust <player> <amount>` key phrase. 
